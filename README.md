@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Komal Devi
+# 👋 Hi, I'm Komal
 
 ### 💻 Computer Engineering Student | Full-Stack Developer | DSA Enthusiast
 
@@ -10,15 +10,11 @@
 
 ## 🌟 About Me
 
-🎓 I'm a **Computer Engineering student** passionate about software development and problem solving.
-
 💻 I enjoy building **full-stack web applications** and exploring new technologies.
 
-🧩 Currently focused on **Data Structures & Algorithms** and improving my problem-solving skills.
+🧩 Currently focused on improving  problem-solving skills.
 
-🤖 Exploring **AI/ML** and looking for opportunities to work on real-world projects.
-
-🚀 My goal is to continuously learn, build, and become a better software developer.
+🤖 Exploring almost everything and looking for opportunities to work on real-world projects.
 
 ---
 
@@ -65,45 +61,6 @@
 
 ---
 
-## 🧩 DSA & Problem Solving
-
-I'm actively practicing **Data Structures & Algorithms** and solving coding problems.
-
-### Topics I'm working on
-
-```text
-Arrays
-Strings
-Hashing
-Two Pointers
-Sliding Window
-Linked Lists
-Stacks & Queues
-Binary Search
-Recursion
-Trees
-Graphs
-Dynamic Programming
-```
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=komaldevi202006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=komaldevi202006&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=komaldevi202006&theme=tokyonight&hide_border=true"/>
-</p>
-
----
 
 
 
