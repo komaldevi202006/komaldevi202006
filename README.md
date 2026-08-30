@@ -10,11 +10,9 @@
 
 ## 🌟 About Me
 
-💻 I enjoy building **full-stack web applications** and exploring new technologies.
+💻 I enjoy building **full-stack web applications** and exploring new technologies. 
 
-🧩 Currently focused on improving  problem-solving skills.
 
-🤖 Exploring almost everything and looking for opportunities to work on real-world projects.
 
 ---
 
