@@ -78,10 +78,3 @@
 
 ---
 
-<p align="center">
-  ⭐ <b>Thanks for visiting my profile!</b> ⭐
-</p>
-
-<p align="center">
-  <i>Keep learning. Keep building. Keep growing. 🚀</i>
-</p>
